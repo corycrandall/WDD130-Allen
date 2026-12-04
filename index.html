@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/styles.css?v=2">
 </head>
 <body>
     <header>
@@ -31,7 +31,6 @@
             <h1>A cleaner ride starts here.</h1>
             <p>Mobile detailing in Fairfield, Montana, and nearby areas. We help cars and trucks look their best.</p>
             <a class="button" href="tel:+14067810969">Call for a Quote</a>
-            <!-- TODO: add a hero photo of a detailed vehicle with descriptive alt text -->
         </section>
 
         <!-- THREE SERVICE COLUMNS (wireframe: image, small icon, label) -->
@@ -39,20 +38,23 @@
             <h2>Services that make your vehicle shine</h2>
             <div class="service-grid">
                 <article>
-                    <div class="placeholder">Image placeholder: clean vehicle interior</div>
-                    <div class="icon-placeholder" title="Icon placeholder"></div>
+                    <div class="photo"><img src="images/clean_vehicle_interior.jpg" alt="Clean black leather and fabric seats inside a detailed vehicle" loading="lazy"></div>
+                    <img class="service-icon" src="images/icon-interior.svg" alt="" width="72" height="72">
                     <h3>Interior</h3>
                     <p>Vacuuming and interior cleaning.</p>
                 </article>
                 <article>
-                    <div class="placeholder">Image placeholder: freshly washed exterior</div>
-                    <div class="icon-placeholder" title="Icon placeholder"></div>
+                    <div class="photo"><img src="images/freshly_washed_exterior.jpeg" alt="Hand wiping a car hood with a blue microfiber towel" loading="lazy"></div>
+                    <img class="service-icon" src="images/icon-exterior.svg" alt="" width="72" height="72">
                     <h3>Exterior</h3>
                     <p>Washing and exterior cleaning.</p>
                 </article>
                 <article>
-                    <div class="placeholder">Image placeholder: full detail before and after</div>
-                    <div class="icon-placeholder" title="Icon placeholder"></div>
+                    <div class="before-after" role="img" aria-label="Car seats before cleaning, stained and dirty (top), and after a full detail, clean and bright (bottom)">
+                        <span class="before"></span>
+                        <span class="after"></span>
+                    </div>
+                    <img class="service-icon" src="images/icon-full-detail.svg" alt="" width="72" height="72">
                     <h3>Full Detail</h3>
                     <p>Complete interior and exterior cleaning.</p>
                 </article>
@@ -62,7 +64,7 @@
         <!-- FEATURE BAND (wireframe: image with an overlapping text card and button) -->
         <section class="feature">
             <div class="feature-inner">
-                <div class="placeholder">Image placeholder: ceramic coated paint</div>
+                <img src="images/ceramic_coated_paint.jpeg" alt="Water beading on the glossy black paint of a ceramic coated car" width="738" height="348" loading="lazy">
                 <div class="feature-card">
                     <h2>Ceramic Coating</h2>
                     <p>Long-lasting paint protection using Gyeon Q² Mohs.</p>
